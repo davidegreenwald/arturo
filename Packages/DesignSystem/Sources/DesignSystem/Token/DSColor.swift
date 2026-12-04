@@ -26,6 +26,11 @@ public extension DS {
         /// itself.
         public static let hairline = SwiftUI.Color.primary.opacity(0.14)
 
+        /// A boundary that has to be seen: keycap outlines and similar edges.
+        /// Clears the 3:1 non-text floor against `canvas`; `hairline` measures
+        /// 1.34:1 there and is decorative only.
+        public static let boundary = SwiftUI.Color.primary.opacity(0.42)
+
         public static let textPrimary = SwiftUI.Color.primary
         public static let textSecondary = SwiftUI.Color.secondary
         public static let textTertiary = SwiftUI.Color(nsColor: .tertiaryLabelColor)

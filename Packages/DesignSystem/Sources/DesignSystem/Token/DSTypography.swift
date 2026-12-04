@@ -11,6 +11,11 @@ public extension DS {
         /// Supporting labels and captions.
         public static let caption = SwiftUI.Font.system(.caption)
 
+        /// Helper text for shortcut hints and secondary guidance — one step
+        /// above `caption`, proportional, and still Dynamic-Type capable.
+        /// `.callout` resolves to 12 pt on macOS at default text size.
+        public static let hint = SwiftUI.Font.system(.callout)
+
         /// The large numeric value on a metric card (direction 11's 76px
         /// number, scaled down for a two-column grid). Rounded design pairs
         /// with the native-baseline look (D7).
