@@ -153,7 +153,12 @@ struct SlideshowView: View {
                 .foregroundStyle(DS.Color.textPrimary)
             Button("Dismiss") { model.dismissError() }
                 .buttonStyle(.plain)
-                .foregroundStyle(DS.Color.accent)
+                // Not `DS.Color.accent`: the accent is a fill colour, and as text
+                // on this material it measures under 4.5:1 at either lightness.
+                // The underline keeps the control recognisable without relying
+                // on colour alone (WCAG 1.4.1).
+                .foregroundStyle(DS.Color.textPrimary)
+                .underline()
         }
         .font(DS.Font.caption)
         .padding(.horizontal, DS.Space.sm)
